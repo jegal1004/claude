@@ -1,0 +1,17 @@
+번호,분류,제목,채널,언어,성격,링크
+01,공식 아카데미,Claude Academy 전체 허브,Anthropic,영어,강좌 목록,https://academy.claude.com/
+02,공식 아카데미,Claude 101,Anthropic,영어,입문 강좌,https://academy.claude.com/courses/claude-101
+03,공식 아카데미,Claude Code 101,Anthropic,한국어,입문 강좌,https://academy.claude.com/ko/courses/claude-code-101/
+04,공식 아카데미,Anthropic Courses (Skilljar),Anthropic,영어,심화 과정,https://anthropic.skilljar.com/
+05,공식 아카데미,Anthropic 공식 Videos 허브,Anthropic,영어,데모 영상,https://claude.com/resources/videos
+06,한국어 입문,"AI 초보자를 위한 클로드 사용법 | 2026 최신 가이드 (30페이지 PDF 무료 제공)",AI에 진심 | 게으른 유튜버,한국어,기능 훑기,https://www.youtube.com/watch?v=joRMS911Nc4
+07,한국어 입문,"「클로드」 이 영상 하나로 끝냅니다 (80분 총정리)",Jay Choi | 인디해커 라이프,한국어,전체 총정리,https://www.youtube.com/watch?v=La7sir6uVjw
+08,한국어 입문,클로드 AI 완전 정복 가이드 (설치부터 심층 사고·프로젝트 활용까지),오토코더,한국어,실습형,https://www.youtube.com/watch?v=Zpgf3qcHxb4
+09,클로드 코드 & MCP,[2시간 풀버전] 클로드코드 풀코스 - AI를 잘 쓰는 방법,시현의 모험,한국어,풀코스,https://www.youtube.com/watch?v=DDAKFq7zplY
+10,클로드 코드 & MCP,클로드코드 튜토리얼 완전정복 | Claude Code Full Guide Tutorial,하리아빠 HariFatherKR,한국어,실습형,https://www.youtube.com/watch?v=d7i8Nt8xAxA
+11,클로드 코드 & MCP,MCP써야 진짜 Claude다! 500% 활용 튜토리얼,시민개발자 구씨,한국어,MCP 입문,https://www.youtube.com/watch?v=fkqXQOjj8cA
+12,클로드 코드 & MCP,"""강남역 미팅 잡아줘"" 한마디에 일정+경로+알람까지? | 클로드 + 카카오 PlayMCP 활용가이드",직장인 GPT 멘토,한국어,국내 서비스 연동,https://www.youtube.com/watch?v=VwT2ihv8Iug
+13,글로벌 마스터클래스,Mastering Claude Code in 30 minutes,Anthropic,영어,공식 입문,https://www.youtube.com/watch?v=6eBSHbLKuN0
+14,글로벌 마스터클래스,Claude Code best practices | Code w/ Claude,Anthropic,영어,실무 습관,https://www.youtube.com/watch?v=gv0WHhKelSE
+15,글로벌 마스터클래스,Prompting for Agents | Code w/ Claude,Anthropic,영어,에이전트 프롬프트,https://www.youtube.com/watch?v=XSZP9GhhuAc
+16,글로벌 마스터클래스,"Claude Code Full Course – Autonomous Goals, MCP, and VS Code Setup",freeCodeCamp.org,영어,무료 풀코스,https://www.youtube.com/watch?v=7l6bXLAKyEI

@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 편집기
+.vscode/
+.idea/
+*.swp
+*~
+
+# 클로드 코드 로컬 설정 (개인 설정은 올리지 않습니다)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 임시 파일
+*.tmp
+*.log
+.tmp*/
